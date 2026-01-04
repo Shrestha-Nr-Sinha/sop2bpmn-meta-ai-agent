@@ -1,0 +1,53 @@
+Organization: Org Name
+
+Process Name: Police Liaison Information Request Owner: Compliance Dept System: Themis, RFS, Email
+
+1. Log Incoming Request The Police Liaison Team receives a request via email. They must immediately log the request to ensure an audit trail exists.
+
+Risk: Request is lost or ignored, leading to legal non-compliance.
+
+Control: Auto-forwarding rule captures email; Officer manually confirms receipt within 2 hours.
+
+IT System: Police Liaison Shared Mailbox / Outlook.
+
+Documentation: SOP-001: Intake Procedures.
+
+2. Validate Authenticity The officer reviews the request for required identifiers (Case Reference, Officer Badge Number).
+
+Risk: Releasing data to an impersonator (Social Engineering attack).
+
+Control: Verify Officer Badge Number against the External Police Database.
+
+IT System: External Police Database.
+
+Documentation: Data Privacy Act - Section 29.
+
+3. Assess Privacy Compliance Review the request against the "Data Sharing Policy" to ensure the request is proportionate.
+
+Risk: Excessive data disclosure (GDPR Breach).
+
+Control: "Four Eyes" check (Second officer must review decision).
+
+IT System: None (Manual Review).
+
+Documentation: GDPR Article 6(1).
+
+4. Retrieve Documents Use internal systems to gather the requested customer data.
+
+Risk: Retrieving the wrong customer's data (Data mixing).
+
+Control: Match Customer ID, DOB, and Address before export.
+
+IT System: Themis (Core Banking) and RFS (Records Management).
+
+Documentation: Work Instruction: Data Extraction.
+
+5. Update Tracking System Log the completion of the request and attach the final decision notice.
+
+Risk: Incomplete audit trail for regulatory inspection.
+
+Control: System enforces mandatory fields before closing the ticket.
+
+IT System: Warrant Task Tracker.
+
+Documentation: Retention Policy 2024.

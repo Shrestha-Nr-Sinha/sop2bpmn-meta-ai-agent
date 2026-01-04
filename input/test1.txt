@@ -1,0 +1,40 @@
+Process Name: 
+Starting Event: The process begins with receiving a warrant request or court order.
+
+1. Receive and Review Warrant Request: 
+Initiate the process by receiving a court order or warrant request. 
+Checks include verifying the authenticity of the warrant, ensuring it originates from official police emails with proper signatures, and confirming it is dated and signed by the court. 
+
+2. Handle Warrantless Requests: 
+If a request lacks a warrant, the bank must validate the necessity of the request and ensure proper documentation on official letterhead is received, signed by an appropriate officer. 
+
+3. Document Tracking and Record Creation: 
+Update the Police Liaison Tracker with new entries for received warrants, including comprehensive tracking details (date received, status, type, due dates, etc.) and adding them to the SharePoint Warrant Folder. 
+
+4. Respond to Warranty Requests: 
+Communicate via email with police, updating them on any pending documents, and confirming the official channels are being utilized. 
+
+5. Execute Warrant Processing Steps: 
+Create folders in SharePoint for tracking cases, prioritize warrants based on urgency, conduct LINX searches, and compile required documents. This involves locating emails and effectively using grid view in systems for data entry. 
+
+6. Manage Case Creation in Themis: Create or select an existing entity related to the warrant request, input all necessary customer and case details into Themis for case management. 
+
+7. Conduct Quality Checks and Validation: Review email requests, confirm details through LINX searches, and execute necessary checks to verify warrant information and compliance before proceeding. 
+
+8. Schedule and Document Case Reviews: 
+Determine the review schedule for ongoing cases and maintain notes for documentation purposes within Themis. 
+
+9. Finalize Warrant Execution: 
+Use ControlIQ to mark requests as finalized, ensuring that documentation is saved properly, and update the tracker once requests are closed. 
+
+10. Address Special Cases: 
+Follow appropriate procedures for unique circumstances, such as safety concerns or multiple warrant requests, involving communication with respective teams based on specific protocols. 
+
+11. Send Documentation and Notify Police: 
+Share pertinent documents with police, updating them as required through email and ensuring compliance with security settings. 
+
+12. Handle Iterative Feedback and Edits: 
+Continue to revisit prior requests for updates or additional information, ensuring the process stays dynamic and responsive to changes. This includes clarifying any requests that may require additional validation with superiors.  
+
+Ending Event: 
+The process concludes when all actions are finalized, documented, and the tracker is updated to reflect that the case is closed.

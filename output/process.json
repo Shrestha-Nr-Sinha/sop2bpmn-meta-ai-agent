@@ -1,0 +1,41 @@
+{
+    "process_name": "Access Request and Granting",
+    "steps": [
+        {
+            "id": "step_1",
+            "type": "task",
+            "lane": "Employee",
+            "name": "Send access request",
+            "attributes": {
+                "risk": "None",
+                "control": "None",
+                "it_system": "Email"
+            },
+            "next_step_id": "step_2"
+        },
+        {
+            "id": "step_2",
+            "type": "task",
+            "lane": "Manager",
+            "name": "Check and approve request",
+            "attributes": {
+                "risk": "Wrong approval",
+                "control": "Check ID",
+                "it_system": "None"
+            },
+            "next_step_id": "step_3"
+        },
+        {
+            "id": "step_3",
+            "type": "task",
+            "lane": "Admin",
+            "name": "Grant access",
+            "attributes": {
+                "risk": "None",
+                "control": "None",
+                "it_system": "None"
+            },
+            "next_step_id": "end"
+        }
+    ]
+}

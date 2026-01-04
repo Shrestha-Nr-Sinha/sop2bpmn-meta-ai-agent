@@ -1,0 +1,9 @@
+# Ignore the virtual environment folder completely
+venv/
+
+# Ignore environment variables (Your API Key)
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc

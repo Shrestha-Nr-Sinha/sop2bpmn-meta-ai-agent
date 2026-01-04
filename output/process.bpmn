@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" 
+                  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" 
+                  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" 
+                  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+                  id="Definitions_1" 
+                  targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_1" isExecutable="false">
+
+    <bpmn:startEvent id="StartEvent_1" name="Start">
+    </bpmn:startEvent>
+    
+    <bpmn:task id="step_1" name="Send access request">
+        <bpmn:documentation>RISK: None
+CONTROL: None
+SYSTEM: Email
+ROLE: Employee</bpmn:documentation>
+    </bpmn:task>
+
+    <bpmn:task id="step_2" name="Check and approve request">
+        <bpmn:documentation>RISK: Wrong approval
+CONTROL: Check ID
+SYSTEM: None
+ROLE: Manager</bpmn:documentation>
+    </bpmn:task>
+
+    <bpmn:task id="step_3" name="Grant access">
+        <bpmn:documentation>RISK: None
+CONTROL: None
+SYSTEM: None
+ROLE: Admin</bpmn:documentation>
+    </bpmn:task>
+
+    <bpmn:endEvent id="EndEvent_1" name="End">
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="Flow_Start" sourceRef="StartEvent_1" targetRef="step_1" />
+<bpmn:sequenceFlow id="Flow_step_1_next" sourceRef="step_1" targetRef="step_2" />
+<bpmn:sequenceFlow id="Flow_step_2_next" sourceRef="step_2" targetRef="step_3" />
+<bpmn:sequenceFlow id="Flow_step_3_end" sourceRef="step_3" targetRef="EndEvent_1" />
+
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
