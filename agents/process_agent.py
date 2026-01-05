@@ -1,13 +1,23 @@
 import os
+from dotenv import load_dotenv  # <-- This was missing
 import json
 import google.generativeai as genai
 import time
 
+# 1. Load the secret .env file immediately
+load_dotenv()
+
 class ProcessAgent:
     def __init__(self):
+        # 2. Now this will successfully find your key
         api_key = os.getenv("GEMINI_API_KEY")
+        
         if not api_key:
-            raise ValueError("GEMINI_API_KEY not found in environment variables")
+            raise ValueError("GEMINI_API_KEY not found. Please check your .env file.")
+            
+        genai.configure(api_key=api_key)
+        
+        # Using the stable model we agreed on
         self.model = genai.GenerativeModel('models/gemini-flash-latest')
 
     def analyze_process(self, content_data):
@@ -58,8 +68,14 @@ class ProcessAgent:
                 cleaned_text = response.text.replace("```json", "").replace("```", "").strip()
                 return json.loads(cleaned_text)
             except Exception as e:
+                # Retry on rate limits
                 if "429" in str(e) or "Quota" in str(e):
                     time.sleep(10)
                     continue
+                # If it's the API key error, fail immediately (don't retry)
+                if "API_KEY" in str(e):
+                    return {"error": "Invalid API Key or Key not found."}
+                
                 return {"error": f"Gemini API Error: {str(e)}"}
-        return {"error": "Server busy."}
+        
+        return {"error": "Server busy. Please try again later."}
